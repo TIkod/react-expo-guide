@@ -218,7 +218,7 @@ import { ScrollView, Text } from 'react-native';
 ### Базовая структура файла компонента
 
 ```tsx
-// components/Card.tsx
+// src/components/Card.tsx
 
 import { View, Text, StyleSheet } from 'react-native';
 
@@ -259,7 +259,7 @@ const styles = StyleSheet.create({
 ### Использование компонента
 
 ```tsx
-// app/(tabs)/index.tsx
+// src/app/index.tsx
 
 import { View } from 'react-native';
 import Card from '@/components/Card';
@@ -279,7 +279,7 @@ export default function HomeScreen() {
 Компонент может принимать дочерние элементы через `children`:
 
 ```tsx
-// components/Container.tsx
+// src/components/Container.tsx
 
 import { View } from 'react-native';
 import { ReactNode } from 'react';
@@ -307,7 +307,7 @@ export default function Container({ children }: ContainerProps) {
 
 - Компоненты — с большой буквы: `Card`, `UserAvatar`, `LoginButton`
 - Файлы компонентов — с большой буквы: `Card.tsx`, `UserAvatar.tsx`
-- Файлы экранов (в папке `app/`) — с маленькой: `index.tsx`, `profile.tsx`
+- Файлы экранов (в папке `src/app/`) — с маленькой: `index.tsx`, `profile.tsx`
 - Один компонент — один файл
 
 ---
@@ -316,7 +316,7 @@ export default function Container({ children }: ContainerProps) {
 
 ### Задание 2.1 — Компонент ProfileCard
 
-Создай компонент `components/ProfileCard.tsx` который показывает:
+Создай компонент `src/components/ProfileCard.tsx` который показывает:
 - Аватар (можно любую картинку)
 - Имя пользователя
 - Email
@@ -328,7 +328,7 @@ export default function Container({ children }: ContainerProps) {
 
 ### Задание 2.2 — Условный рендеринг
 
-Создай компонент `components/StatusBadge.tsx`:
+Создай компонент `src/components/StatusBadge.tsx`:
 - Принимает `status: 'online' | 'offline' | 'busy'`
 - Показывает точку нужного цвета (зелёный/серый/красный) и текст статуса
 

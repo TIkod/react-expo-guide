@@ -257,7 +257,7 @@ function Parent() {
 Можно вынести логику с хуками в отдельную функцию — это кастомный хук.
 
 ```tsx
-// hooks/useCounter.ts
+// src/hooks/useCounter.ts
 import { useState } from 'react';
 
 function useCounter(initialValue = 0) {
@@ -288,7 +288,7 @@ function CounterScreen() {
 ### Кастомный хук для загрузки данных
 
 ```tsx
-// hooks/useFetch.ts
+// src/hooks/useFetch.ts
 import { useState, useEffect } from 'react';
 
 function useFetch<T>(url: string) {
@@ -354,7 +354,7 @@ function UserScreen({ userId }: { userId: number }) {
 **Задача:** Создай кастомный хук `useLocalStorage` (замена AsyncStorage для веб-части) или `useDebounce`:
 
 ```tsx
-// hooks/useDebounce.ts
+// src/hooks/useDebounce.ts
 function useDebounce<T>(value: T, delay: number): T {
   const [debouncedValue, setDebouncedValue] = useState(value);
 

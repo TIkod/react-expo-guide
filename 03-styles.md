@@ -298,7 +298,7 @@ const styles = StyleSheet.create({
 
 ## Тема и цвета — хорошая практика
 
-Создай файл `constants/Colors.ts`:
+Создай файл `src/constants/Colors.ts`:
 
 ```ts
 export const Colors = {
@@ -331,7 +331,7 @@ export const Colors = {
 
 ### Задание 3.2 — Экран входа (макет)
 
-Создай экран `app/login.tsx` только с вёрсткой (без логики):
+Создай экран `src/app/login.tsx` только с вёрсткой (без логики):
 - Логотип по центру сверху
 - Два поля: Email и Пароль
 - Кнопка "Войти" на всю ширину
