@@ -1,3 +1,5 @@
+# Разработано организацией TICODE (https://ticode.online/)
+
 # Тема 9: Работа с API и fetch
 
 ## fetch в React Native

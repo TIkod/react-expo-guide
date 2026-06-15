@@ -1,7 +1,5 @@
 # React Native Expo — Junior (TICODE - https://ticode.online/)
 
-## (Курс в разработке, темы появляются по мере написания)
-
 Полный курс с нуля до Junior-разработчика.
 
 **Предварительные знания:** JavaScript, HTML, CSS ✅

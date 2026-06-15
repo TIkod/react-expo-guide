@@ -1,3 +1,5 @@
+# Разработано организацией TICODE (https://ticode.online/)
+
 # Тема 7: Списки и FlatList
 
 ## Почему не ScrollView для списков?

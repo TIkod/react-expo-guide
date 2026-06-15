@@ -1,3 +1,5 @@
+# Разработано организацией TICODE (https://ticode.online/)
+
 # Тема 11: Context API и управление состоянием
 
 ## Проблема: Prop Drilling
