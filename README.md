@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TIkod/Tikod/main/ticode-logo.svg" alt="TICode" width="600">
+</p>
+
 # React Native Expo — Junior (TICODE - https://ticode.online/)
 
 Полный курс с нуля до Junior-разработчика.
